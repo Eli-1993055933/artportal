@@ -7181,7 +7181,7 @@
         "deadline_note": "1groodb",
         "disciplines": "1vq83jt"
       },
-      "_fail_streak": 0,
+      "_fail_streak": 1,
       "geo_ll": [
         13.4,
         52.52
@@ -11332,7 +11332,7 @@
       },
       "cover": "assets/covers/6bee8b7125910f9b.jpg",
       "cover_source": "screenshot",
-      "_fail_streak": 0,
+      "_fail_streak": 1,
       "geo_ll": [
         116.41,
         39.9
@@ -12296,7 +12296,7 @@
         "country": "3tz79",
         "disciplines": "1s9bus6"
       },
-      "_fail_streak": 0,
+      "_fail_streak": 1,
       "cover": "assets/covers/1f982544e8d04d35.jpg",
       "cover_source": "screenshot",
       "geo_ll": [
@@ -19732,7 +19732,7 @@
       "last_seen": "2026-12-04",
       "updated_at": "2026-08-21",
       "_via": "search",
-      "_fail_streak": 0,
+      "_fail_streak": 1,
       "cover": "assets/covers/e32b75c4b793b7be.jpg",
       "cover_source": "screenshot",
       "geo_ll": [
@@ -20255,7 +20255,7 @@
       "last_seen": "2026-12-04",
       "updated_at": "2026-07-25",
       "_via": "search",
-      "_fail_streak": 0,
+      "_fail_streak": 1,
       "cover": "assets/covers/20bb896f5c71b2d2.jpg",
       "cover_source": "screenshot",
       "geo_ll": [
@@ -21262,7 +21262,7 @@
       "last_seen": "2026-12-04",
       "updated_at": "2026-07-28",
       "_via": "search",
-      "_fail_streak": 0,
+      "_fail_streak": 1,
       "cover": "assets/covers/095138702e0d8435.jpg",
       "cover_source": "screenshot",
       "geo_ll": [
@@ -21318,7 +21318,7 @@
       "last_seen": "2026-12-04",
       "updated_at": "2026-07-28",
       "_via": "search",
-      "_fail_streak": 0,
+      "_fail_streak": 1,
       "cover": "assets/covers/e51158630e8a7875.jpg",
       "cover_source": "screenshot",
       "geo_ll": [
@@ -56872,7 +56872,7 @@
       "geo_ev": "伦敦",
       "cover_audit": "2026-10-09 审核撤换(URL 共用×7)",
       "cover_source": "screenshot",
-      "_fail_streak": 0
+      "_fail_streak": 1
     },
     {
       "id": "artquest-opportunities-p1-black-artists-grant",
@@ -84607,7 +84607,7 @@
       "updated_at": "2026-08-23",
       "cover": "https://assets.atdw-online.com.au/images/9b6743e147fa9cf92b85f87d68684daf.jpeg?rect=473%2C0%2C2597%2C1948&amp;w=2048&amp;h=1536&amp;rot=360&amp;q=eyJ0eXBlIjoibGlzdGluZyIsImxpc3RpbmdJZCI6IjU5ZmJkYzlkNzYwMWEwZjI2YjRiNjhiMSIsImRpc3RyaWJ1dG9ySWQiOiI1NmIxZWI5MzQ0ZmVjYTNkZjJlMzIwYzgiLCJhcGlrZXlJZCI6IjU2YjFlZTU5MGNmMjEzYWQyMGRjNTgxOSJ9",
       "cover_source": "sydney.com",
-      "_fail_streak": 1,
+      "_fail_streak": 2,
       "geo_ll": [
         151.21,
         -33.87
@@ -90816,7 +90816,7 @@
       "_via": "search",
       "cover": "assets/covers/6d625d139da196c4.jpg",
       "cover_source": "screenshot",
-      "_fail_streak": 0,
+      "_fail_streak": 1,
       "geo_ll": [
         116.41,
         39.9
@@ -90872,7 +90872,7 @@
       "_via": "search",
       "cover": "assets/covers/53f77b76c9ca2693.jpg",
       "cover_source": "screenshot",
-      "_fail_streak": 0,
+      "_fail_streak": 1,
       "geo_ll": [
         116.41,
         39.9
@@ -90928,7 +90928,7 @@
       "_via": "search",
       "cover": "assets/covers/8e46a80d2108557e.jpg",
       "cover_source": "screenshot",
-      "_fail_streak": 0
+      "_fail_streak": 1
     },
     {
       "id": "search-shufa-第四届全国行草书作品展览征稿启事",
@@ -93575,7 +93575,7 @@
       "_via": "search",
       "cover": "assets/covers/458578c7d7407780.jpg",
       "cover_source": "screenshot",
-      "_fail_streak": 0,
+      "_fail_streak": 1,
       "_deadline_src": "note+原文验证",
       "geo_ll": [
         109.191555,
@@ -151445,7 +151445,7 @@
       "cover": "assets/covers/038ecb8df97fa825.jpg",
       "cover_audit": "2026-10-30 审核撤换(URL 共用×8)",
       "cover_source": "screenshot",
-      "_fail_streak": 0
+      "_fail_streak": 1
     },
     {
       "id": "artquest-opportunities-p2-art-in-manufacturing-artistic-residencie",
@@ -157974,7 +157974,7 @@
       "updated_at": "2026-11-02",
       "cover": "https://g.cpanet.cn/sysuploads/2021/03/29/202103291418334062.jpg",
       "cover_source": "zg.cpanet.cn",
-      "_fail_streak": 0
+      "_fail_streak": 1
     },
     {
       "id": "artistcommunities-open-calls-ilhabela-island-brazil-june-july-2027-se",
@@ -159127,13 +159127,13 @@
       "domain": "artquest.org.uk",
       "org_type": "independent",
       "trust": "auto",
-      "status": "expired",
+      "status": "dead",
       "verified_at": null,
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-30",
       "updated_at": "2026-11-05",
       "cover": "assets/covers/004f02d9a83bde90.jpg",
-      "_fail_streak": 2,
+      "_fail_streak": 3,
       "cover_audit": "2026-11-05 审核撤换(URL 共用×5)",
       "cover_source": "screenshot"
     },
